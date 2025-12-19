@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | ResilienceAI Elite</title>
+    <link rel="icon" type="image/png" href="file:///C:/Users/afnus/.gemini/antigravity/brain/414b5b1b-7c23-4009-9db8-bebf713c754e/favicon_icon_1766168204944.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="dashboard-body">
+    
+    <header class="header-elite">
+        <a href="landing.html" class="logo-elite">
+            <img src="file:///C:/Users/afnus/.gemini/antigravity/brain/414b5b1b-7c23-4009-9db8-bebf713c754e/favicon_icon_1766168204944.png" alt="Logo">
+            <h2>Resilience<span style="color:var(--accent-primary)">AI</span></h2>
+        </a>
+        <div class="system-status" style="display:flex; align-items:center; gap:0.5rem; font-size:0.8rem; color:var(--text-gray);">
+            <div style="width:8px; height:8px; background:var(--accent-secondary); border-radius:50%; box-shadow:0 0 10px var(--accent-secondary);"></div>
+            <span>STOCHASTIC ENGINE ACTIVE</span>
+        </div>
+    </header>
+
+    <main class="dashboard-container">
+        <!-- Input Sidebar -->
+        <aside class="card-elite">
+            <h3 class="control-title">Simulation Params</h3>
+            
+            <div class="input-row">
+                <label>Liquidity Buffer <span class="val" id="initialCashVal">$10,000</span></label>
+                <input type="range" id="initialCash" min="1000" max="100000" step="1000" value="10000">
+            </div>
+            
+            <div class="input-row">
+                <label>Projected Revenue <span class="val" id="revMeanVal">$15,000</span></label>
+                <input type="range" id="revMean" min="5000" max="50000" step="1000" value="15000">
+            </div>
+
+            <div class="input-row">
+                <label>Revenue Volatility <span class="val" id="revStdVal">$3,000</span></label>
+                <input type="range" id="revStd" min="500" max="10000" step="500" value="3000">
+            </div>
+
+            <div class="input-row">
+                <label>Operational Costs <span class="val" id="expMeanVal">$13,000</span></label>
+                <input type="range" id="expMean" min="5000" max="50000" step="1000" value="13000">
+            </div>
+
+            <div class="input-row">
+                <label>Cost Volatility <span class="val" id="expStdVal">$1,000</span></label>
+                <input type="range" id="expStd" min="100" max="5000" step="100" value="1000">
+            </div>
+
+            <button id="simulateBtn" class="glow-btn" style="width:100%; margin-top:1rem;">Recalculate</button>
+        </aside>
+
+        <!-- Visualization -->
+        <section class="card-elite chart-panel-elite" style="grid-column: 2/3;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2rem;">
+                <h3 class="control-title" style="margin:0;">Risk Trajectories</h3>
+                <div style="display:flex; gap:1.5rem; font-size:0.7rem; font-weight:700; color:var(--text-gray);">
+                    <span style="display:flex; align-items:center; gap:0.4rem;"><i style="width:8px; height:8px; background:var(--accent-primary); border-radius:2px;"></i> MEDIAN</span>
+                    <span style="display:flex; align-items:center; gap:0.4rem;"><i style="width:8px; height:8px; background:var(--accent-secondary); border-radius:2px;"></i> P90</span>
+                    <span style="display:flex; align-items:center; gap:0.4rem;"><i style="width:8px; height:8px; background:#ef4444; border-radius:2px;"></i> P10</span>
+                </div>
+            </div>
+            <div style="height:450px;">
+                <canvas id="resilienceChart"></canvas>
+            </div>
+        </section>
+
+        <!-- Metrics -->
+        <section class="metric-grid">
+            <div class="card-elite score-display">
+                <span style="font-size:0.7rem; font-weight:800; color:var(--text-gray); letter-spacing:1px;">RESILIENCE INDEX</span>
+                <div class="score-num" id="scoreValue">--</div>
+                <div class="score-lbl" id="scoreStatus">CALCULATING...</div>
+            </div>
+
+            <div class="card-elite">
+                <span style="font-size:0.7rem; font-weight:800; color:var(--text-gray); letter-spacing:1px;">SURVIVAL PROBABILITY</span>
+                <div style="font-size:2.5rem; font-weight:800; margin-top:1rem;" id="survivalValue">--%</div>
+                <div class="survival-bar-container">
+                    <div class="survival-bar-fill" id="survivalBar" style="width: 0%"></div>
+                </div>
+            </div>
+
+            <div class="card-elite">
+                <span style="font-size:0.7rem; font-weight:800; color:var(--text-gray); letter-spacing:1px;">IDENTIFIED THREAT</span>
+                <div class="risk-tag" id="primaryRisk">ANALYZING...</div>
+            </div>
+        </section>
+
+        <!-- Insights -->
+        <section class="card-elite" style="grid-column: 1 / 4;">
+            <h3 class="control-title">Strategic Recommendations</h3>
+            <div id="insightsList" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:1.5rem;">
+                <div style="color:var(--text-gray); font-style:italic;">Initializing intelligence engine...</div>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
