@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+gunicorn
+numpy
+scipy
+pydantic
+
+# Add any other runtime dependencies your project uses
+# Example: python-multipart, aiohttp, requests
