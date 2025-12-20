@@ -169,11 +169,11 @@ const renderResults = (data) => {
   selectors.insightsList.innerHTML = "";
   data.insights.recommendations.forEach((rec) => {
     const div = document.createElement("div");
-    div.className = "insight-item";
+    div.className = "insight-card-elite animated";
     div.innerHTML = `
             <h4>${rec.action}</h4>
             <p>${rec.rationale}</p>
-            <span class="insight-impact">Impact: ${rec.impact}</span>
+        <div style="margin-top:0.75rem; font-weight:700; color:var(--text-gray);">Impact: <span class="insight-impact">${rec.impact}</span></div>
         `;
     selectors.insightsList.appendChild(div);
   });
