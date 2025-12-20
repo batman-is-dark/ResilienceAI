@@ -127,7 +127,7 @@ const simulate = async () => {
   };
 
   try {
-    const response = await fetch("http://localhost:8000/simulate", {
+    const response = await fetch("https://resilienceai.onrender.com/simulate", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(payload),
@@ -140,7 +140,7 @@ const simulate = async () => {
   } catch (err) {
     console.error(err);
     alert(
-      "Connectivity error. Ensure FastAPI server is running on localhost:8000"
+      "Connectivity error. Please try again later."
     );
   } finally {
     selectors.simulateBtn.innerText = "Compute Projections";
