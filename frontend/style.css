@@ -44,12 +44,13 @@ body::before {
     left: 0;
     width: 100%;
     height: 100%;
-    background-image: url('file:///C:/Users/afnus/.gemini/antigravity/brain/414b5b1b-7c23-4009-9db8-bebf713c754e/hero_visual_1766168188485.png');
+    background-image: url('assets/hero_visual.svg');
+    background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
-    opacity: 0.15;
+    opacity: 0.16;
     z-index: -1;
-    filter: saturate(1.2) brightness(0.8);
+    filter: saturate(1.2) brightness(0.75);
 }
 
 /* --- Global Utilities --- */

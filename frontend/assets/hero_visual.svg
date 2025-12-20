@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop offset="0" stop-color="#071026"/>
+      <stop offset="1" stop-color="#02040a"/>
+    </linearGradient>
+    <filter id="grain"><feTurbulence baseFrequency="0.8" numOctaves="2" stitchTiles="stitch" /></filter>
+  </defs>
+  <rect width="1200" height="600" fill="url(#bg)" />
+  <g opacity="0.12">
+    <path d="M0 200 C200 100 400 300 600 200 C800 100 1000 300 1200 200" stroke="#6d28d9" stroke-width="3" fill="none" stroke-linecap="round" />
+    <path d="M0 300 C200 200 400 400 600 300 C800 200 1000 400 1200 300" stroke="#06b6d4" stroke-width="2" fill="none" opacity="0.7" />
+  </g>
+</svg>
